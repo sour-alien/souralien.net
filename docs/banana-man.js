@@ -21,6 +21,11 @@ It's avaiable for free on the Unity Asset Store, where it's gotten over 70,000 d
 
 <br>
 
+<p>I also occasionally bump into him in the wild. A few apps on the App Store use him, and I've seen him in
+Unity tutorials and devlogs on YouTube.</p>
+
+<br>
+
 <h3>Promo Pics</h3>
 <img src="images/banana man/banana-man-promo1.jpg" alt="banana man standing">
 <img src="images/banana man/banana-man-promo2.jpg" alt="banana man sitting">

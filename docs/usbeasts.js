@@ -61,27 +61,27 @@ juggled.</p>
 <h3>Concept Art</h3>
 <div class="grid">
     <div>
-        <img src="images/usbeasts concept art/Monsoonigon.jpg" alt="Monsoonigon">
+        <img src="images/usbeasts/Monsoonigon.jpg" alt="Monsoonigon">
         <p>Monsoonigon</p>
     </div>
     <div>
-        <img src="images/usbeasts concept art/Harvester.jpg" alt="Harvester">
+        <img src="images/usbeasts/Harvester.jpg" alt="Harvester">
         <p>Harvester</p>
     </div>
     <div>
-        <img src="images/usbeasts concept art/Combustioneer.jpg" alt="Combustioneer">
+        <img src="images/usbeasts/Combustioneer.jpg" alt="Combustioneer">
         <p>Combustioneer</p>
     </div>
     <div>
-        <img src="images/usbeasts concept art/Mantigore.jpg" alt="Mantigore">
+        <img src="images/usbeasts/Mantigore.jpg" alt="Mantigore">
         <p>Mantigore</p>
     </div>
     <div>
-        <img src="images/usbeasts concept art/Motifs.jpg" alt="Motifs">
+        <img src="images/usbeasts/Motifs.jpg" alt="Motifs">
         <p>Drive Motifs</p>
     </div>
     <div>
-        <img src="images/usbeasts concept art/James.jpg" alt="James">
+        <img src="images/usbeasts/James.jpg" alt="James">
         <p>James</p>
     </div>
 </div>
