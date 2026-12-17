@@ -21,7 +21,7 @@ window.DOCS["about-me"] = `
     <br>
     
     <h3>Contact</h3>
-    <p>E-Mail: <a href="mailto:sebastianjimenezpardo@gmail.com">
+    <p>E-mail: <a href="mailto:sebastianjimenezpardo@gmail.com">
     sebastianjimenezpardo@gmail.com</a></p>
     <p>Instagram: 
     <a href="https://www.instagram.com/sour_alien/" target="_blank">
