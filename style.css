@@ -224,7 +224,7 @@ header img {
         left: var(--x, 0%);
         top: var(--y, 0%);
         flex-direction: column;
-        width: auto;
+        width: 180px;
         text-align: center;
         gap: 8px;
         padding: 16px;
