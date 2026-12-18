@@ -3,7 +3,7 @@ window.DOCS = window.DOCS || {};
 window.DOCS["banana-man"] = `
 <h2>Banana Man (2022)</h2>
 
-<img src="images/banana man/banana-man-waving.png" alt="banana man waving" 
+<img src="/assets/images/banana man/banana-man-waving.png" alt="banana man waving" 
 style="width: 50%; height: auto; display: block; margin: 30px auto 0;">
 
 <br>
@@ -27,7 +27,7 @@ Unity tutorials and devlogs on YouTube.</p>
 <br>
 
 <h3>Promo Pics</h3>
-<img src="images/banana man/banana-man-promo1.jpg" alt="banana man standing">
-<img src="images/banana man/banana-man-promo2.jpg" alt="banana man sitting">
-<img src="images/banana man/banana-man-promo3.jpg" alt="banana man lying down">
+<img src="/assets/images/banana man/banana-man-promo1.jpg" alt="banana man standing">
+<img src="/assets/images/banana man/banana-man-promo2.jpg" alt="banana man sitting">
+<img src="/assets/images/banana man/banana-man-promo3.jpg" alt="banana man lying down">
 `;

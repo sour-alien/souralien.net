@@ -18,7 +18,7 @@ body::before {
     bottom: -24px;
     width: 120vw;
     height: 69dvh;
-    background-image: url("images/corner-design.png");
+    background-image: url("assets/images/corner-design.png");
     background-repeat: no-repeat;
     background-position: right bottom;
     background-size: contain;
@@ -87,21 +87,21 @@ header img {
 }
 
 .item.folder .item-icon {
-    background-image: url("images/folder.png");
+    background-image: url("assets/images/folder.png");
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
 }
 
 .item.doc .item-icon {
-    background-image: url("images/doc.png");
+    background-image: url("assets/images/doc.png");
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
 }
 
 .item.link .item-icon {
-    background-image: url("images/link.png");
+    background-image: url("assets/images/link.png");
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
@@ -192,14 +192,14 @@ header img {
 
 @font-face {
     font-family: 'Play';
-    src: url('fonts/Play-Regular.ttf') format('truetype');
+    src: url('assets/fonts/Play-Regular.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
 
 @font-face {
     font-family: 'Play';
-    src: url('fonts/Play-Bold.ttf') format('truetype');
+    src: url('assets/fonts/Play-Bold.ttf') format('truetype');
     font-weight: bold;
     font-style: normal;
 }

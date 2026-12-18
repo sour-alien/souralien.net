@@ -15,6 +15,10 @@ style="color: #cccccc; text-decoration: none;">String Quartet No. 1</a></div>
     <a href="https://tr.ee/YkKYOAz_Ot"
     target="_blank">Listen on Streaming Services</a>
 </p>
+<p style="text-align: center;">
+    <a href="/assets/files/String Quartet No. 1 (Full Score).pdf"
+    target="_blank" rel="noopener">Download Score</a>
+</p>
 
 <br>
 
@@ -44,11 +48,11 @@ to my father for creating the cover art.</p>
 
 <h3>Credits</h3>
 <p>
-  <strong>Fernando Muñoz del Collado</strong> - Violin 1<br>
-  <strong>Eva Trigueros Molina</strong> - Violin 2<br>
-  <strong>Naamán Muñoz Salgado</strong> - Viola<br>
-  <strong>Guillermo Quirós Zumbado</strong> - Cello<br>
-  <strong>Juan Castillo</strong> - Recording engineer
+  <strong>Fernando Muñoz del Collado:</strong> Violin 1<br>
+  <strong>Eva Trigueros Molina:</strong> Violin 2<br>
+  <strong>Naamán Muñoz Salgado:</strong> Viola<br>
+  <strong>Guillermo Quirós Zumbado:</strong> Cello<br>
+  <strong>Juan Castillo:</strong> Recording engineer
 </p>
 <p>Composed, mixed, and mastered by <strong>Sebastian Jiménez-Pardo</strong></p>
 `;

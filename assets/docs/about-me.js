@@ -5,7 +5,7 @@ window.DOCS["about-me"] = `
 <p>My name is Sebastian Jiménez-Pardo. I am 23, originally from Costa Rica and 
 currently based in Pittsburgh, where I study music composition and game design 
 at Carnegie Mellon University.</p>
-<img src="images/headshot.png" alt="headshot"
+<img src="assets/images/headshot.png" alt="headshot"
 style="display: block; width: 250px; max-width: 100%; height: auto; margin: 14px auto;">
     
 <br>
@@ -31,7 +31,7 @@ sebastianjimenezpardo@gmail.com</a></p>
     
 <h3>Resumes</h3>
 <ul>
-    <li><a href="files/Game Dev Resume.pdf" target="_blank" rel="noopener">Game Dev Resume</a></li>
+    <li><a href="/assets/files/Game Dev Resume.pdf" target="_blank" rel="noopener">Game Dev Resume</a></li>
     <li>Music Resume is available upon request. I don't want to spoil unreleased music ;)</li>
 </ul>
 `;

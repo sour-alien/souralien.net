@@ -17,6 +17,7 @@ my friends and I performed songs from my upcoming album Tiki House, as well as t
 <br>
 
 <h3>1. Tiki House</h3>
+<a href="/assets/files/Tiki House (Full Score).pdf" target="_blank" rel="noopener">Download Score</a>
 <p>This is the first song on the album, and the first one I wrote for it.
 I wrote it right after graduating from college, while sitting on the beach in Costa Rica.
 It recounts an annecdote that happened moments earlier, and speaks about transition, 
@@ -63,6 +64,7 @@ self-discovery, and knowing who your true friends are.</p>
 <br>
 
 <h3>2. Gilgamesh</h3>
+<a href="/assets/files/Gilgamesh (Full Score).pdf" target="_blank" rel="noopener">Download Score</a>
 <p>"Gilgamesh" is the second song on Tiki House. It was written
 to follow the hero's journey trope, where each stanza corresponds to a different part of the
 monomyth. The piece portrays myself as a mythical warrior or god-king, venturing into
@@ -111,6 +113,7 @@ to face the icy tundra of Interlochen and adversities of college to gain enlight
 <br>
 
 <h3>3. Inner Child</h3>
+<a href="/assets/files/Inner Child (Full Score).pdf" target="_blank" rel="noopener">Download Score</a>
 <p>"Inner Child" is the fifth song and centerpiece of Tiki House. This 12-minute epic
 explores a major inner conflict I’ve carried for as long as I can remember: the decision to
 either embrace or separate myself from the person I was as a child, and the difficult
@@ -221,7 +224,7 @@ whenever I do, I listen back to this song and remind myself of how far I have co
 
 <br>
 
-<img src="images/a recital about summer vacation/a-recital-about-summer-vacation-poster.jpg" 
+<img src="/assets/images/a recital about summer vacation/a-recital-about-summer-vacation-poster.jpg" 
 alt="recital poster" 
 style="width: 50%; height: auto; display: block; margin: 30px auto 0;">
 
@@ -229,18 +232,18 @@ style="width: 50%; height: auto; display: block; margin: 30px auto 0;">
 
 <h3>Performers</h3>
 <p>
-  <strong>Sebastian Jiménez-Pardo</strong> - Lead Vocals, Acoustic Guitar<br>
-  <strong>Claire Patana</strong> - Backing Vocals, Shaker<br>
-  <strong>Conner McGee</strong> - Electric Guitar<br>
-  <strong>Will Berick</strong> - Bass<br>
-  <strong>Trey Nettles</strong> - Drums<br>
-  <strong>Olivia Fritz</strong> - Flute<br>
-  <strong>Morgan Fanyo-Tabak</strong> - Trumpet<br>
-  <strong>Miranda Johnson</strong> - Horn<br>
-  <strong>Nick Fagnilli</strong> - Piano<br>
-  <strong>Amy Gilbert</strong> - Violin 1<br>
-  <strong>Satchi Kanashiro</strong> - Violin 2<br>
-  <strong>Nathan Gaynor</strong> - Viola<br>
-  <strong>Camden Wentz</strong> - Cello
+  <strong>Sebastian Jiménez-Pardo:</strong> Lead Vocals, Acoustic Guitar<br>
+  <strong>Claire Patana:</strong> Backing Vocals, Shaker<br>
+  <strong>Conner McGee:</strong> Electric Guitar<br>
+  <strong>Will Berick:</strong> Bass<br>
+  <strong>Trey Nettles:</strong> Drums<br>
+  <strong>Olivia Fritz:</strong> Flute<br>
+  <strong>Morgan Fanyo-Tabak:</strong> Trumpet<br>
+  <strong>Miranda Johnson:</strong> Horn<br>
+  <strong>Nick Fagnilli:</strong> Piano<br>
+  <strong>Amy Gilbert:</strong> Violin 1<br>
+  <strong>Satchi Kanashiro:</strong> Violin 2<br>
+  <strong>Nathan Gaynor:</strong> Viola<br>
+  <strong>Camden Wentz:</strong> Cello
 </p>
 `;
