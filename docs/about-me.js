@@ -26,4 +26,12 @@ window.DOCS["about-me"] = `
     <p>Instagram: 
     <a href="https://www.instagram.com/sour_alien/" target="_blank">
     @sour_alien</a></p>
+    
+    <br>
+    
+    <h3>Resumes</h3>
+    <ul>
+        <li><a href="files/Game Dev Resume.pdf" target="_blank" rel="noopener">Game Dev Resume</a></li>
+        <li>Music Resume is available upon request. I don't want to spoil unreleased music ;)</li>
+    </ul>
 `;
