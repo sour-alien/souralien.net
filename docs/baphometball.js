@@ -32,10 +32,12 @@ In addition, I helped implement UI and sound effects for footsteps, shooting, an
 <br>
 
 <h2>Credits</h2>
-<p><strong>Andreas Wieslander:</strong> Art &amp; UI</p>
-<p><strong>Angela Zhu:</strong> Programming, Audio Integration</p>
-<p><strong>Bella Alt:</strong> Art &amp; UI</p>
-<p><strong>Eve Frackelton-Nelson:</strong> Art &amp; UI</p>
-<p><strong>Josh Wilson:</strong> Production</p>
-<p><strong>Sebastian Jiménez-Pardo:</strong> Programming, Level Design, Audio Integration</p>
+<p>
+  <strong>Andreas Wieslander:</strong> Art &amp; UI<br>
+  <strong>Angela Zhu:</strong> Programming, Audio Integration<br>
+  <strong>Bella Alt:</strong> Art &amp; UI<br>
+  <strong>Eve Frackelton-Nelson:</strong> Art &amp; UI<br>
+  <strong>Josh Wilson:</strong> Production<br>
+  <strong>Sebastian Jiménez-Pardo:</strong> Programming, Level Design, Audio Integration
+</p>
 `;

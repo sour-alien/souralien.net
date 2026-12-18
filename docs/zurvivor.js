@@ -28,9 +28,11 @@ support for dual-wielding. With more time, I think we could've pulled it off.</p
 <br>
 
 <h3>Credits</h3>
-<p><strong>Sebastian Jiménez-Pardo:</strong> Lead Programmer, System Designer, Sprite Artist</p>
-<p><strong>Kamaal Walker:</strong> Project Director, Game Designer, Programmer, FX Artist</p>
-<p><strong>Logan Volandi:</strong> Game Designer</p>
-<p><strong>Armando López:</strong> Game Designer, Programmer</p>
-<p><strong>Isaac Tsuyuki:</strong> Game Designer, Programmer, Sprite Artist</p>
+<p>
+  <strong>Sebastian Jiménez-Pardo:</strong> Lead Programmer, System Designer, Sprite Artist<br>
+  <strong>Kamaal Walker:</strong> Project Director, Game Designer, Programmer, FX Artist<br>
+  <strong>Logan Volandi:</strong> Game Designer<br>
+  <strong>Armando López:</strong> Game Designer, Programmer<br>
+  <strong>Isaac Tsuyuki:</strong> Game Designer, Programmer, Sprite Artist
+</p>
 `;

@@ -33,10 +33,12 @@ working on menus and light-novel mechanics.</p>
 <br>
 
 <h3>Credits</h3>
-<p><strong>Andreas Wieslander:</strong> Production, Playtesting, Lighting Design</p>
-<p><strong>Angela Zhu:</strong> Unity Development, C# Scripting, Sound Design</p>
-<p><strong>Bella Alt:</strong> 3D Asset Creation, Trailer Direction</p>
-<p><strong>Eve Frackelton-Nelson:</strong> 2D Asset Creation, Sound Design</p>
-<p><strong>Josh Wilson:</strong> Dialogue Writing, Sound Design</p>
-<p><strong>Sebastian Jiménez-Pardo:</strong> Unity Development, C# Scripting</p>
+<p>
+  <strong>Andreas Wieslander:</strong> Production, Playtesting, Lighting Design<br>
+  <strong>Angela Zhu:</strong> Unity Development, C# Scripting, Sound Design<br>
+  <strong>Bella Alt:</strong> 3D Asset Creation, Trailer Direction<br>
+  <strong>Eve Frackelton-Nelson:</strong> 2D Asset Creation, Sound Design<br>
+  <strong>Josh Wilson:</strong> Dialogue Writing, Sound Design<br>
+  <strong>Sebastian Jiménez-Pardo:</strong> Unity Development, C# Scripting
+</p>
 `;

@@ -31,10 +31,12 @@ smoothly. I also repurpoused the dialogue system I built for a prototype of USBe
 <br>
 
 <h3>Credits</h3>
-<p><strong>Andreas Wieslander:</strong> Production</p>
-<p><strong>Angela Zhu:</strong> Programming, Level Design, Secondary Production</p>
-<p><strong>Bella Alt:</strong> Art (Tilemaps, UI &amp; Environment)</p>
-<p><strong>Eve Frackelton-Nelson:</strong> Art (Characters &amp; Assets)</p>
-<p><strong>Josh Wilson:</strong> Sound Design, Puzzle Design</p>
-<p><strong>Sebastian Jiménez-Pardo:</strong> Programming, Level Design</p>
+<p>
+  <strong>Andreas Wieslander:</strong> Production<br>
+  <strong>Angela Zhu:</strong> Programming, Level Design, Secondary Production<br>
+  <strong>Bella Alt:</strong> Art (Tilemaps, UI &amp; Environment)<br>
+  <strong>Eve Frackelton-Nelson:</strong> Art (Characters &amp; Assets)<br>
+  <strong>Josh Wilson:</strong> Sound Design, Puzzle Design<br>
+  <strong>Sebastian Jiménez-Pardo:</strong> Programming, Level Design
+</p>
 `;

@@ -39,4 +39,16 @@ the members of the exceptional Cuarteto Sinfónico, who brought the score to lif
 process smooth and effortless. I would like to extend my most heartfelt gratitude to my parents—to whom I am dedicating this piece. Their loving guidance 
 taught me to live in appreciation of beauty and art, and their unconditional support allows me to pursue my passions every day. A special thanks also goes 
 to my father for creating the cover art.</p>
+
+<br>
+
+<h3>Credits</h3>
+<p>
+  <strong>Fernando Muñoz del Collado</strong> - Violin 1<br>
+  <strong>Eva Trigueros Molina</strong> - Violin 2<br>
+  <strong>Naamán Muñoz Salgado</strong> - Viola<br>
+  <strong>Guillermo Quirós Zumbado</strong> - Cello<br>
+  <strong>Juan Castillo</strong> - Recording engineer
+</p>
+<p>Composed, mixed, and mastered by <strong>Sebastian Jiménez-Pardo</strong></p>
 `;
