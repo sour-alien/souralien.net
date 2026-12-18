@@ -3,11 +3,11 @@ window.DOCS = window.DOCS || {};
 window.DOCS["string-quartet-no-1"] = `
 <h2>String Quartet No. 1 (Feb 2026)</h2>
 
-<iframe src="https://www.youtube.com/embed/videoseries?si=JwNDDr61wWuHizml&amp;list=OLAK5uy_kwbB7SU7rYwbTrBCqB5FPDYcbvb0NnXxI" 
-title="YouTube video player" 
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-referrerpolicy="strict-origin-when-cross-origin" 
-allowfullscreen></iframe>
+<iframe width="100%" height="350" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A2179399391&color=%239eca57&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true">
+</iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;">
+<a href="https://soundcloud.com/sebastianjimenezpardo" title="Sebastian Jiménez-Pardo" target="_blank" style="color: #cccccc; text-decoration: none;">Sebastian Jiménez-Pardo</a> · 
+<a href="https://soundcloud.com/sebastianjimenezpardo/sets/string-quartet-no-1" title="String Quartet No. 1" target="_blank" 
+style="color: #cccccc; text-decoration: none;">String Quartet No. 1</a></div>
 
 <br>
 
