@@ -10,8 +10,9 @@ allowfullscreen></iframe>
     
 <br>
     
-<p>'A Recital About Summer Vacation' was the title of my junior composition recital, in which
+<p>"A Recital About Summer Vacation" was the title of my junior composition recital, in which
 my friends and I performed songs from my upcoming album Tiki House, as well as two movements of my string quartet.
+This recital was kind of the 'soft launch' of my album, which I've been working on since 2022.
 </p>
 
 <br>
@@ -19,7 +20,7 @@ my friends and I performed songs from my upcoming album Tiki House, as well as t
 <h3>1. Tiki House</h3>
 <a href="/assets/files/Tiki House (Full Score).pdf" target="_blank" rel="noopener">Download Score</a>
 <p>This is the first song on the album, and the first one I wrote for it.
-I wrote it right after graduating from college, while sitting on the beach in Costa Rica.
+I wrote it right after graduating from high-school, while sitting on the beach in Costa Rica.
 It recounts an annecdote that happened moments earlier, and speaks about transition, 
 self-discovery, and knowing who your true friends are.</p>
 <br>
@@ -117,7 +118,7 @@ to face the icy tundra of Interlochen and adversities of college to gain enlight
 <p>"Inner Child" is the fifth song and centerpiece of Tiki House. This 12-minute epic
 explores a major inner conflict I’ve carried for as long as I can remember: the decision to
 either embrace or separate myself from the person I was as a child, and the difficult
-relationship between my own inner child and myself. At many points throughout my life I
+relationship between my own inner child and me. At many points throughout my life I
 have felt the need to forcefully mature, or reject naive and childish tendencies, which has
 always led to anxiety and self-loathing. The song culminates in the decision to become
 one with my inner child again and accept the fact that despite my imperfections and
