@@ -17,6 +17,7 @@ window.DOCS["usbeasts"] = `
 
 <br>
 
+<h3>Game Concept</h3>
 <p>USBeasts is a solo indie project inspired by battle-toy cartoons from the 2000s,
 such as Beyblade and Bakugan, as well as DS and 3DS-era Pokémon games. In the
 game's universe, people have discovered how to load USB sticks, called drives, with the
@@ -30,6 +31,7 @@ mechanics from fighting games, such as frame data and juggling.</p>
 
 <br>
 
+<h3>Story</h3>
 <p>The player follows James, a young adult in his early 20s who has come into
 possession of a drive containing the monster Monsoonigon. When James battles
 alongside him, he slowly realizes that the monster is starting to develop its own
@@ -44,14 +46,25 @@ dialogue and artwork.</p>
 
 <br>
 
-<p>This build a combat vertical slice allowing one or two players to
-select one of five test drives and fight against each other or a COM. Under the hood, I
-built a combat system where each individual move stores an animation clip, a timeline of
-events (like spawning hitboxes and hurtboxes), and behavior data, paired with a custom
-Unity Editor Move Previewer window that lets me scrub through a move's animation and
-inspect its detectors. Characters string moves together using move sequences, which
+<h3>Technical Breakdown</h3>
+<p>This build is a vertical slice of combat, allowing one or two players to
+select one of five test drives and fight against each other or a COM.</p>
+
+
+<p>Under the hood, I built a combat system where each individual move stores an animation clip, 
+a timeline ofevents (like spawning hitboxes and hurtboxes), and behavior data.</p>
+
+
+<p>I also created a custom Unity Editor Move Previewer window that lets me scrub through a 
+move's animation and inspect its detectors.</p>
+
+
+Characters string moves together using move sequences, which
 advance or branch into other sequences based on conditions like queued inputs,
-grounded state, or animation completion. Instead of using Unity's built-in physics, I also
+grounded state, or animation completion.</p>
+
+
+<p>Instead of using Unity's built-in physics, I also
 created a custom kinematic character controller with tunable gravity arcs and launch
 decay to make movement deterministic and prevent characters from infinitely getting
 juggled.</p>
