@@ -101,27 +101,6 @@ header img {
     --icon: url("assets/images/link.png");
 }
 
-.item.folder .item-icon {
-    background-image: url("assets/images/folder.png");
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: center;
-}
-
-.item.doc .item-icon {
-    background-image: url("assets/images/doc.png");
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: center;
-}
-
-.item.link .item-icon {
-    background-image: url("assets/images/link.png");
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: center;
-}
-
 .hidden {
     display: none !important;
 }
@@ -230,10 +209,9 @@ header img {
 
 .carousel-track {
     display: flex;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
+    overflow-x: hidden;
     scroll-behavior: smooth;
-    scrollbar-width: none;
+    touch-action: pan-y;
     aspect-ratio: 16 / 9;
 }
 

@@ -8,7 +8,7 @@ window.DOCS["a-recital-about-summer-vacation"] = `
 title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
 referrerpolicy="strict-origin-when-cross-origin" 
 allowfullscreen></iframe>
-<img src="/assets/images/a recital about summer vacation/a-recital-about-summer-vacation-poster.jpg" 
+<img src="/assets/images/a-recital-about-summer-vacation/a-recital-about-summer-vacation-poster.jpg" 
 alt="recital poster" data-caption="Recital poster">
 style="width: 50%; height: auto; display: block; margin: 30px auto 0;">
 </div>
