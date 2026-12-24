@@ -80,6 +80,7 @@ header img {
     background-repeat: no-repeat;
     background-position: center;
     background-image: var(--icon);
+    image-rendering: pixelated;
 }
 
 .item-label {
@@ -337,7 +338,6 @@ header img {
     .item-icon {
         width: 69px;
         height: 69px;
-        image-rendering: pixelated;
     }
 
     .item-label {
