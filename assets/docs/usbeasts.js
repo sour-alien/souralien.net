@@ -52,7 +52,7 @@ select one of five test drives and fight against each other or a COM.</p>
 
 
 <p>Under the hood, I built a combat system where each individual move stores an animation clip, 
-a timeline ofevents (like spawning hitboxes and hurtboxes), and behavior data.</p>
+a timeline of events (like spawning hitboxes and hurtboxes), and behavior data.</p>
 
 
 <p>I also created a custom Unity Editor Move Previewer window that lets me scrub through a 
