@@ -2,11 +2,16 @@ window.DOCS = window.DOCS || {};
 
 window.DOCS["a-recital-about-summer-vacation"] = `
 <h2>A Recital About Summer Vacation (Apr 2026)</h2>
-    
+
+<div class="carousel">
 <iframe src="https://www.youtube.com/embed/jWKM2IADhiE?si=0ye7mPKh87QzBeGG" 
 title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
 referrerpolicy="strict-origin-when-cross-origin" 
 allowfullscreen></iframe>
+<img src="/assets/images/a recital about summer vacation/a-recital-about-summer-vacation-poster.jpg" 
+alt="recital poster" data-caption="Recital poster">
+style="width: 50%; height: auto; display: block; margin: 30px auto 0;">
+</div>
     
 <br>
     
@@ -222,12 +227,6 @@ whenever I do, I listen back to this song and remind myself of how far I have co
   I guess their roots run far deeper than mine<br>
   So I'll sing to them until the day I die
 </p>
-
-<br>
-
-<img src="/assets/images/a recital about summer vacation/a-recital-about-summer-vacation-poster.jpg" 
-alt="recital poster" 
-style="width: 50%; height: auto; display: block; margin: 30px auto 0;">
 
 <br>
 

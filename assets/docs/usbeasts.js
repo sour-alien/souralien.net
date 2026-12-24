@@ -72,31 +72,13 @@ juggled.</p>
 <br>
 
 <h3>Concept Art</h3>
-<div class="grid">
-    <div>
-        <img src="/assets/images/usbeasts/Monsoonigon.jpg" alt="Monsoonigon">
-        <p>Monsoonigon</p>
-    </div>
-    <div>
-        <img src="/assets/images/usbeasts/Harvester.jpg" alt="Harvester">
-        <p>Harvester</p>
-    </div>
-    <div>
-        <img src="/assets/images/usbeasts/Combustioneer.jpg" alt="Combustioneer">
-        <p>Combustioneer</p>
-    </div>
-    <div>
-        <img src="/assets/images/usbeasts/Mantigore.jpg" alt="Mantigore">
-        <p>Mantigore</p>
-    </div>
-    <div>
-        <img src="/assets/images/usbeasts/Motifs.jpg" alt="Motifs">
-        <p>Drive Motifs</p>
-    </div>
-    <div>
-        <img src="/assets/images/usbeasts/James.jpg" alt="James">
-        <p>James</p>
-    </div>
+<div class="carousel">
+<img src="/assets/images/usbeasts/Monsoonigon.jpg" alt="Monsoonigon" data-caption="Monsoonigon">
+<img src="/assets/images/usbeasts/Harvester.jpg" alt="Harvester" data-caption="Harvester">
+<img src="/assets/images/usbeasts/Combustioneer.jpg" alt="Combustioneer" data-caption="Combustioneer">
+<img src="/assets/images/usbeasts/Mantigore.jpg" alt="Mantigore" data-caption="Mantigore">
+<img src="/assets/images/usbeasts/Motifs.jpg" alt="Motifs" data-caption="Motifs">
+<img src="/assets/images/usbeasts/James.jpg" alt="James" data-caption="James">
 </div>
 
 <br>
