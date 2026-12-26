@@ -3,6 +3,13 @@ window.DOCS = window.DOCS || {};
 window.DOCS["painted-skin"] = `
 <h2>Painted Skin (2026)</h2>
 
+<div class="tags">
+<strong>Software/Tools:</strong>
+<span>Unity</span>
+<span>C#</span>
+<span>Unity Version Control</span>
+</div>
+
 <iframe src="https://www.youtube.com/embed/TCMSqdfXxkQ?si=kl2-FRXyMFhXXRk1" 
 title="YouTube video player" 
 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 

@@ -3,6 +3,14 @@ window.DOCS = window.DOCS || {};
 window.DOCS["motion-matching-experiment"] = `
 <h2>Motion Matching Experiment (2025-Present)</h2>
 
+<div class="tags">
+<strong>Software/Tools:</strong>
+<span>Unity</span>
+<span>C#</span>
+<span>Affinity</span>
+<span>Unity Version Control</span>
+</div>
+
 <iframe src="https://www.youtube.com/embed/cPKTG-1MSq4?si=FXwfyp5OmgEzjnip" 
     title="YouTube video player" 
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
@@ -18,6 +26,7 @@ window.DOCS["motion-matching-experiment"] = `
 
 <br>
 
+<h3>Background</h3>
 <p>This project showcases my implementation of motion matching in Unity from
 scratch. Normally, characters in video games are animated via state machines, using
 individual animation clips for every variation of a character’s movement. This gets messy
@@ -39,6 +48,7 @@ human motion.</p>
 
 <br>
 
+<h3>Technical Breakdown</h3>
 <p>In my implementation, a trajectory is a list of future positions representing the
 character's predicted path from player input, simulated like a rope that becomes taut
 when pulled straight and creates slack when curved, with the spacing between nodes
@@ -56,6 +66,7 @@ integrating them should be straightforward.</p>
 
 <br>
 
+<h3>Next Steps</h3>
 <p>As the sole developer of this project, this represents a system I have been refining
 over several iterations. I am pleased with where it stands now, though it is far from
 finished. Next, I hope to extend the system beyond basic locomotion into actions like

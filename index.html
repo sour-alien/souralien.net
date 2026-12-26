@@ -17,29 +17,43 @@
 
 <main class="desktop">
 
-    <!--about me-->
-    <button type="button" class="item doc"
-            data-window="about-me" data-title="about me"
-            style="--x: 56%; --y: 21%;">
-        <span class="item-icon"></span>
-        <span class="item-label">about me</span>
-    </button>
+    <!--readme-->
+    <div class="window sticky" style="--x: 8%; --y: 8%; --w: 30%; --h: auto;">
+        <div class="window-titlebar">
+            <span class="window-title">readme</span>
+        </div>
+        <div class="window-content">
+            <h1>⋆✮⋆Welcome to my desktop⋆✮⋆</h1>
+            <p>I'm Sebastian Jiménez-Pardo. I'm 23, originally from Costa Rica and
+                currently based in Pittsburgh, where I study music composition and game design
+                at Carnegie Mellon University.</p>
+            <br>
+            <p>Click on folders to navigate around.</p>
+        </div>
+    </div>
 
     <!--games-->
-    <a href="games" class="item folder" style="--x: 40%; --y: 40%;">
+    <a href="games" class="item folder" style="--x: 55%; --y: 45%;">
         <span class="item-icon"></span>
         <span class="item-label">games</span>
     </a>
 
     <!--music-->
-    <a href="music" class="item folder" style="--x: 25%; --y: 50%;">
+    <a href="music" class="item folder" style="--x: 35%; --y: 55%;">
         <span class="item-icon"></span>
         <span class="item-label">music</span>
     </a>
 
+    <!--instagram-->
+    <a href="https://www.instagram.com/sour_alien/" class="item link"
+       target="_blank" rel="noopener noreferrer"
+       style="--x: 75%; --y: 15%;">
+        <span class="item-icon"></span>
+        <span class="item-label">instagram</span>
+    </a>
+
 </main>
 
-<script src="assets/docs/about-me.js"></script>
 <script src="script.js"></script>
 
 </body>

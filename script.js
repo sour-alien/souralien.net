@@ -51,11 +51,12 @@ function initCarousels(container = document) {
         carousel.appendChild(track);
         carousel.insertAdjacentHTML("beforeend", `
             <div class="carousel-controls">
-                <button type="button" class="carousel-btn prev" aria-label="Previous">&lt; Prev</button>
+                <button type="button" class="btn carousel-btn prev" aria-label="Previous">&lt; Prev</button>
                 <span class="carousel-counter"></span>
-                <button type="button" class="carousel-btn next" aria-label="Next">Next &gt;</button>
+                <button type="button" class="btn carousel-btn next" aria-label="Next">Next &gt;</button>
             </div>
         `);
+
 
         // controls
         const slides = track.querySelectorAll(".carousel-slide");

@@ -10,6 +10,7 @@
 <body>
 
 <header>
+    <a href="../index.html" class="btn">&lt; Back</a>
     <a href="../../index.html">
         <img src="../../assets/images/wordmark.png" alt="souralien.net">
     </a>
@@ -18,19 +19,23 @@
 <main class="desktop">
 
     <!--readme-->
-    <button type="button" class="item doc"
-            data-window="shark-pup-studios-readme"
-            data-title="readme"
-            style="--x: 18%; --y: 16%;">
-        <span class="item-icon"></span>
-        <span class="item-label">readme</span>
-    </button>
+    <div class="window sticky" style="--x: 52%; --y: 7%; --w: 35%; --h: auto;">
+        <div class="window-titlebar">
+            <span class="window-title">readme</span>
+        </div>
+        <div class="window-content">
+            <p>Shark Pup Studios was formed in Game Design, Prototyping & Production,
+                a course open to students of all majors. The class was split into two random
+                groups tasked with creating three games, each in two weeks. My group—a six-person
+                team of artists, programmers, and game designers—became Shark Pup Studios.</p>
+        </div>
+    </div>
 
     <!--baphometball-->
     <button type="button" class="item doc"
             data-window="baphometball"
             data-title="baphometball - indie game project"
-            style="--x: 32%; --y: 42%; --icon: url('assets/images/baphometball/baphometball-icon.png')">
+            style="--x: 18%; --y: 42%; --icon: url('assets/images/baphometball/baphometball-icon.png')">
         <span class="item-icon"></span>
         <span class="item-label">baphometball - indie game project</span>
     </button>
@@ -39,7 +44,7 @@
     <button type="button" class="item doc"
             data-window="fin"
             data-title="fin - indie game project"
-            style="--x: 46%; --y: 34%; --icon: url('assets/images/fin/fin-icon.png')">
+            style="--x: 31%; --y: 34%; --icon: url('assets/images/fin/fin-icon.png')">
         <span class="item-icon"></span>
         <span class="item-label">fin - indie game project</span>
     </button>
@@ -48,7 +53,7 @@
     <button type="button" class="item doc"
             data-window="painted-skin"
             data-title="painted skin - indie game project"
-            style="--x: 60%; --y: 50%; --icon:
+            style="--x: 45%; --y: 50%; --icon:
             url('assets/images/painted-skin/painted-skin-icon.png')">
         <span class="item-icon"></span>
         <span class="item-label">painted skin - indie game project</span>
@@ -56,7 +61,6 @@
 
 </main>
 
-<script src="../../assets/docs/shark-pup-studios-readme.js"></script>
 <script src="../../assets/docs/baphometball.js"></script>
 <script src="../../assets/docs/fin.js"></script>
 <script src="../../assets/docs/painted-skin.js"></script>

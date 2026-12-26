@@ -3,6 +3,13 @@ window.DOCS = window.DOCS || {};
 window.DOCS["banana-man"] = `
 <h2>Banana Man (2022)</h2>
 
+<div class="tags">
+<strong>Software/Tools:</strong>
+<span>Unity</span>
+<span>Blender</span>
+<span>Affinity</span>
+</div>
+
 <div class="carousel">
 <img src="/assets/images/banana-man/banana-man-promo1.jpg" alt="banana man standing">
 <img src="/assets/images/banana-man/banana-man-promo2.jpg" alt="banana man sitting">

@@ -3,6 +3,13 @@ window.DOCS = window.DOCS || {};
 window.DOCS["third-person-camera-system"] = `
 <h2>Third-Person Camera System (2021)</h2>
 
+<div class="tags">
+<strong>Software/Tools:</strong>
+<span>Unity</span>
+<span>C#</span>
+<span>Affinity</span>
+</div>
+
 <iframe src="https://www.youtube.com/embed/-wRP-n_B9no?si=rOIck3OSw7ZY8MOK" 
 title="YouTube video player"
 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"

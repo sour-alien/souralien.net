@@ -2,6 +2,17 @@ window.DOCS = window.DOCS || {};
 
 window.DOCS["usbeasts"] = `
 <h2>USBeasts (2025-Present)</h2>
+<div class="tags">
+<strong>Software/Tools:</strong>
+<span>Unity</span>
+<span>C#</span>
+<span>Blender</span>
+<span>Aseprite</span>
+<span>Affinity</span>
+<span>Procreate</span>
+<span>Unity Version Control</span>
+</div>
+
 <iframe src="https://www.youtube.com/embed/zbYRKMkzaAE?si=BYYCCEHQAC-oZk7x" 
     title="YouTube video player" 
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
@@ -50,19 +61,15 @@ dialogue and artwork.</p>
 <p>This build is a vertical slice of combat, allowing one or two players to
 select one of five test drives and fight against each other or a COM.</p>
 
-
 <p>Under the hood, I built a combat system where each individual move stores an animation clip, 
 a timeline of events (like spawning hitboxes and hurtboxes), and behavior data.</p>
-
 
 <p>I also created a custom Unity Editor Move Previewer window that lets me scrub through a 
 move's animation and inspect its detectors.</p>
 
-
-Characters string moves together using move sequences, which
+<p>Characters string moves together using move sequences, which
 advance or branch into other sequences based on conditions like queued inputs,
 grounded state, or animation completion.</p>
-
 
 <p>Instead of using Unity's built-in physics, I also
 created a custom kinematic character controller with tunable gravity arcs and launch

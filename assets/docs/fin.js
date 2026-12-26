@@ -3,6 +3,14 @@ window.DOCS = window.DOCS || {};
 window.DOCS["fin"] = `
 <h2>Fin (2026)</h2>
 
+<div class="tags">
+<strong>Software/Tools:</strong>
+<span>Unity</span>
+<span>C#</span>
+<span>Procreate</span>
+<span>Unity Version Control</span>
+</div>
+
 <iframe src="https://www.youtube.com/embed/oYGhTcvOXGU?si=-ogWnUinv0EVWno-" 
 title="YouTube video player" 
 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 

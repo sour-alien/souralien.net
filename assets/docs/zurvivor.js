@@ -3,6 +3,16 @@ window.DOCS = window.DOCS || {};
 window.DOCS["zurvivor"] = `
 <h2>ZURVIVOR (2022-2023)</h2>
 
+<div class="tags">
+<strong>Software/Tools:</strong>
+<span>Unity</span>
+<span>C#</span>
+<span>Aseprite</span>
+<span>Affinity</span>
+<span>Procreate</span>
+<span>Unity Version Control</span>
+</div>
+
 <iframe src="https://www.youtube.com/embed/X6WJxwphw18?si=OqpobNF0iIWSFF3D"
 title="YouTube video player"
 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"

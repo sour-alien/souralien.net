@@ -3,6 +3,14 @@ window.DOCS = window.DOCS || {};
 window.DOCS["baphometball"] = `
 <h2>Baphometball (2026)</h2>
     
+<div class="tags">
+<strong>Software/Tools:</strong>
+<span>Unity</span>
+<span>C#</span>
+<span>Affinity</span>
+<span>Perforce</span>
+</div>
+    
 <iframe src="https://www.youtube.com/embed/aXJqNo24zXE?si=TDm9M7c41jZgh-Gl" 
 title="YouTube video player" 
 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 

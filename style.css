@@ -2,6 +2,7 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    font-family: "Play", sans-serif;
 }
 
 body {
@@ -36,21 +37,21 @@ html, body {
 
 header {
     display: flex;
-    justify-content: flex-end;
+    justify-content: space-between;
     align-items: center;
     width: 100%;
+    min-height: 60px;
     padding: 14px 16px;
 }
 
-header a {
-    display: inline-block;
-    max-width: 65%; /* prevents wide wordmarks from exceeding phone width */
+header a:last-child {
+    margin-left: auto;
 }
 
 header img {
     display: block;
-    height: 24px;       /* slightly more compact on mobile */
-    max-width: 100%;    /* forces logo to shrink if wider than header */
+    height: 24px;
+    max-width: 65vw;
     width: auto;
     object-fit: contain;
 }
@@ -84,7 +85,6 @@ header img {
 }
 
 .item-label {
-    font-family: "Play", sans-serif;
     font-size: 18px;
     color: #FEFCF0;
     text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.9);
@@ -100,6 +100,25 @@ header img {
 
 .item.link {
     --icon: url("assets/images/link.png");
+}
+
+.btn {
+    display: inline-block;
+    padding: 3px 10px;
+    background-color: #9ECA57;
+    color: #000000;
+    border: 2px solid #000000;
+    box-shadow: 2px 2px 0 #000000;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+.btn:active {
+    transform: translate(2px, 2px);
+    box-shadow: none;
 }
 
 .hidden {
@@ -128,14 +147,12 @@ header img {
     padding: 8px 12px;
     background-color: #9ECA57;
     color: #000000;
-    font-family: "Play", sans-serif;
 }
 
 .window-close {
     background: none;
     border: none;
     color: #000000;
-    font-family: "Play", sans-serif;
     font-weight: bold;
     font-size: 21px;
     cursor: pointer;
@@ -151,7 +168,6 @@ header img {
     overflow-y: auto;
     line-height: 1.6;
     color: #000000;
-    font-family: "Play", sans-serif;
 }
 
 .window-content h3 {
@@ -191,6 +207,37 @@ header img {
     margin: 14px auto;
 }
 
+.window.sticky {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    width: calc(100% - 32px);
+    max-height: none;
+    margin: 8px 16px 12px;
+    z-index: 10;
+}
+
+.window.sticky .window-content {
+    font-size: 15px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin-top: 6px;
+}
+
+.tags span {
+    font-size: 0.85rem;
+    font-weight: bold;
+    padding: 2px 8px;
+    border: 1.5px solid #000000;
+    background-color: #FFFFFF;
+}
+
 .grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -206,6 +253,7 @@ header img {
 .carousel {
     border: 2px solid #000000;
     background-color: #141414;
+    margin: 8px 0 0;
 }
 
 .carousel-track {
@@ -268,19 +316,6 @@ header img {
 
 .carousel-btn {
     flex-shrink: 0;
-    padding: 3px 10px;
-    background-color: #9ECA57;
-    color: #000000;
-    border: 2px solid #000000;
-    box-shadow: 2px 2px 0 #000000;
-    font-family: inherit;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.carousel-btn:active {
-    transform: translate(2px, 2px);
-    box-shadow: none;
 }
 
 .carousel-counter {
@@ -356,6 +391,16 @@ header img {
 
     .window-content iframe {
         width: 96%;
+    }
+
+    .window.sticky {
+        position: absolute;
+        left: var(--x, auto);
+        top: var(--y, 20px);
+        width: var(--w, 320px);
+        height: var(--h, auto);
+        max-height: 75vh;
+        margin: 0;
     }
 
     .grid {
