@@ -21,8 +21,8 @@ body::before {
     height: 100lvh;
     background-image: url("assets/images/corner-design.png");
     background-repeat: no-repeat;
-    background-position: right bottom;
     background-size: min(100vw, 520px) auto;
+    background-position: right bottom;
     pointer-events: none;
     z-index: -1;
 }
