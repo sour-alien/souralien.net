@@ -16,13 +16,13 @@ body::before {
     content: "";
     position: fixed;
     top: 0;
-    right: -16px;
+    right: 0;
     width: 100vw;
-    height: calc(100lvh + 21px);
+    height: 100vh;
     background-image: url("assets/images/corner-design.png");
     background-repeat: no-repeat;
-    background-size: min(100vw, 520px) auto;
     background-position: right bottom;
+    background-size: min(100vw, 560px) auto;
     pointer-events: none;
     z-index: -1;
 }
@@ -349,6 +349,11 @@ header img {
         display: flex;
         flex-direction: column;
         height: 100vh;
+    }
+
+    body::before {
+        height: calc(100lvh + 90px);
+        right: -16px;
     }
 
     .desktop {
