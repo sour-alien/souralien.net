@@ -2,9 +2,7 @@ window.DOCS = window.DOCS || {};
 
 window.DOCS["third-person-camera-system"] = `
 <h2>Third-Person Camera System (2021)</h2>
-
 <div class="tags">
-<strong>Software/Tools:</strong>
 <span>Unity</span>
 <span>C#</span>
 <span>Affinity</span>

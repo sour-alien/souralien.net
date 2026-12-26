@@ -2,9 +2,7 @@ window.DOCS = window.DOCS || {};
 
 window.DOCS["zurvivor"] = `
 <h2>ZURVIVOR (2022-2023)</h2>
-
 <div class="tags">
-<strong>Software/Tools:</strong>
 <span>Unity</span>
 <span>C#</span>
 <span>Aseprite</span>

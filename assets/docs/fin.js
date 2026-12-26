@@ -2,9 +2,7 @@ window.DOCS = window.DOCS || {};
 
 window.DOCS["fin"] = `
 <h2>Fin (2026)</h2>
-
 <div class="tags">
-<strong>Software/Tools:</strong>
 <span>Unity</span>
 <span>C#</span>
 <span>Procreate</span>

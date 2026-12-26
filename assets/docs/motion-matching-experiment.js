@@ -2,9 +2,7 @@ window.DOCS = window.DOCS || {};
 
 window.DOCS["motion-matching-experiment"] = `
 <h2>Motion Matching Experiment (2025-Present)</h2>
-
 <div class="tags">
-<strong>Software/Tools:</strong>
 <span>Unity</span>
 <span>C#</span>
 <span>Affinity</span>

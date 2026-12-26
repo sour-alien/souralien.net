@@ -2,9 +2,7 @@ window.DOCS = window.DOCS || {};
 
 window.DOCS["banana-man"] = `
 <h2>Banana Man (2022)</h2>
-
 <div class="tags">
-<strong>Software/Tools:</strong>
 <span>Unity</span>
 <span>Blender</span>
 <span>Affinity</span>

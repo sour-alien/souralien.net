@@ -3,7 +3,6 @@ window.DOCS = window.DOCS || {};
 window.DOCS["usbeasts"] = `
 <h2>USBeasts (2025-Present)</h2>
 <div class="tags">
-<strong>Software/Tools:</strong>
 <span>Unity</span>
 <span>C#</span>
 <span>Blender</span>
