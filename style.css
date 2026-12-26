@@ -15,9 +15,9 @@ body {
 body::before {
     content: "";
     position: fixed;
-    right: -18px;
-    bottom: -24px;
-    width: 120vw;
+    right: 0;
+    bottom: 0;
+    width: 100vw;
     height: 69dvh;
     background-image: url("assets/images/corner-design.png");
     background-repeat: no-repeat;
